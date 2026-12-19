@@ -1,0 +1,16 @@
+
+Basic Text Entry & Formatting
+
+• Create a new file. Press Ctrl + N to open a blank tab and start typing.
+• Choose a language. Go to the top menu and select Language to enable syntax highlighting for code (like Python, Java, HTML, or SQL).
+• Save your work. Press Ctrl + S to save the file as plain text (.txt) or a specific code file extension.
+
+Add Text to Multiple Lines at Once
+
+If you are trying to insert the same word, symbol, or number across several lines simultaneously, use these methods:
+• Multi-line cursor. Hold Alt + Shift and use the Up/Down arrow keys (or drag your mouse) to create a tall blinking cursor across multiple lines, then type your text.
+• Add to the start or end of every line. As several commenters note on Stack Overflow:
+	1. Press Ctrl + H to open the Replace window.
+	2. Under Search Mode at the bottom left, select Regular expression.
+	3. In Find what, type ^ to target the start of every line, or $ to target the end.
+	4. In Replace with, type the text you want to add and click Replace All.
